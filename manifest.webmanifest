@@ -1,0 +1,12 @@
+{
+  "name": "健身训练专家系统",
+  "short_name": "健身训练专家",
+  "description": "增肌 · 减脂 · 力量 · 康复 · 饮食搭配 · 25+ 产生式规则",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#08141f",
+  "theme_color": "#7ee0ff",
+  "lang": "zh-CN",
+  "icons": []
+}
